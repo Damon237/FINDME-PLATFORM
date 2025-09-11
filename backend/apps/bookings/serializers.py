@@ -13,5 +13,15 @@ class BookingSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Booking
-        fields = ['__all__']
-        read_only_fields = ['user', 'created_at', 'updated_at']
+        fields = [
+            "id",
+            "service",
+            "service_id",
+            "booking_date",
+            "status",
+            "user",
+            "created_at",
+            "updated_at",
+        ]
+        read_only_fields = ["user", "created_at", "updated_at"]
+
